@@ -1,0 +1,70 @@
+<html>
+    <head>
+        <title>Online Shopping</title>
+        <link rel = "stylesheet" href = "input.css">
+        <script src="index.js"></script>
+    </head>
+    <body>
+        <div style="display: flex; justify-content: space-around; padding-left: 50; padding-top: 5; padding-right: 20;">
+            <div>
+                <img src="shop.jpg" width = 50 height = 50 style="padding-right: 20;">
+                <input id="search" type="text" placeholder = "Search Bar"></input>
+            </div>
+            <div>
+                <span class="TopBanner">About us</span>
+                <span class="TopBanner">Contact</span>
+                <span class="TopBanner">Signup</span>
+                <span class="TopBanner">Login</span>
+            </div>
+        </div>
+        <div style="display: flex; justify-content: space-between;">
+            <div id="totalItemDiv">
+                <span style="font-weight: bold; padding-left: 50; padding-top: 100;" >Total Items : 5</span>
+            </div>
+            <div style="display: grid; 
+            grid-template-columns: 5em 100px 30%;
+            grid-template-rows: 200px auto;
+            gap: 100px; padding-left:  300; padding-top: 100; padding-bottom: 5; padding-right: 20;">
+                <div id="mouse">
+                    <img  src="download.jpg" width="150" height="150">
+                    <br/>   
+                    <span class="Items">Mouse</span>
+                    <span class="Items">500Rs<span>
+                    <button onclick = purchase(1)>Add to cart</button>
+                </div>
+                <div id ="Laptop">
+                    <img src="laptop.jpg" width="150" height="150">
+                    <br/>   
+                    <span class="Items">Laptop</span>
+                    <span class="Items">100000</span>
+                    <button onclick = purchase(2)>Add to cart</button>
+                </div>
+                <div id ="Keyboard">
+                    <img src="keyboard.jpg" width="150" height="150">
+                    <br/>   
+                    <span class="Items">Keyboard</span>
+                    <span class="Items">450</span>
+                    <button onclick = purchase(3)>Add to cart</button>
+                </div>
+                <div id = "Earphones">
+                    <img src="earphones.jpg" width="150" height="150">
+                    <br/>   
+                    <span class="Items">Earphones</span>
+                    <span class="Items">50</span>
+                    <button onclick = purchase(4)>Add to cart</button>
+                </div>
+                <div id="Mobile">
+                    <img src="mobile.jpg" width="150" height="150">
+                    <br/>   
+                    <span class="Items">Mobile</span>
+                    <span class="Items">50000</span>
+                    <button onclick = purchase(5)>Add to cart</button>
+                </div>
+            </div>
+            <div id="CartDiv">
+                <span style="font-weight: bold; padding-right: 100;" >Cart</span>
+                <br/>
+            </div>
+        </div>
+    </body>
+</html>
